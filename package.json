@@ -1,0 +1,18 @@
+{
+  "name": "clarity-platform",
+  "version": "1.0.0",
+  "description": "Frontend-only project (Vite + React)",
+  "private": true,
+  "main": "frontend/index.html",
+  "scripts": {
+    "de": "npm --prefix frontend run dev",
+    "dev": "npm --prefix frontend run dev",
+    "build": "npm --prefix frontend run build",
+    "preview": "npm --prefix frontend run preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {}
+}
+
